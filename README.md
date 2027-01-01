@@ -12,3 +12,10 @@ AI工作台都用于WorkBuddy、千问办公、豆包工作、Codex、Claude Cod
 
 当然你也可以在网盘来下载这些AI工作台源码文件：
 网盘链接: https://pan.baidu.com/s/1mWBYnK9b20Gd7pJaxIeveg?pwd=8888 提取码: 8888 
+
+
+
+在workbuddy或者豆包工作，输入这样一句：
+https://github.com/zifengai/aiworkbench帮我安装xx工作台
+
+xx就是上面的列举过的工作台，你也可以在这个github网址上看下有哪些工作台，然后xx替换成你想要哪个工作台。
